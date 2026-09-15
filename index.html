@@ -3,110 +3,606 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arpa Portfolio</title>
+
+    <title>Arpa Ghosh | CSE Student & Web Developer</title>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
-    <nav id="nav">
-        <h2>Arpa Ghosh</h2>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#achievements">Achievements</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
 
-    <section class="hero">
-        <img src="New folder/profile.png" class="profile" alt="Arpa Ghosh">
-        <h2>Hi I'm</h2>
-        <h1>Arpa Ghosh</h1>
-        <h3>Frontend Developer | Engineering Student</h3>
-        <button onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">View Projects</button>
-    </section>
+            <a href="#home" class="logo">Arpa</a>
 
-    <section id="about" class="section show">
-        <h2>About Me</h2>
-        <p style="font-size: 1.1rem; line-height: 1.6;">
-            Passionate <strong style="color: #e73c7e;">engineering student</strong> who loves building 
-            modern, responsive and user-friendly websites.
-        </p>
-    </section>
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
-    <section id="skills" class="section show">
-        <h2>Skills</h2>
-        <div class="skills">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>C++</span>
-            <span>Git</span>
-            <span>Django</span>
-        </div>
-    </section>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-    <section id="projects" class="section show">
-        <h2>Projects</h2>
-        <div class="card" style="border-left-color: #23a6d5;">
-            <h3>Office Employee Management System</h3>
-            <p>A comprehensive Django-based system for managing employee data, departments, and roles efficiently.</p>
-            <div style="margin-top: 15px;">
-                <a href="https://github.com/Arpa84/office_emp_proj" target="_blank" class="project-btn">View Code</a>
+        </nav>
+    </header>
+
+
+    <!-- Home -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <p class="hello">Hello, I'm</p>
+
+            <h1>Arpa Ghosh</h1>
+
+            <h2>CSE Student</h2>
+
+            <p class="intro">
+                I am a Computer Science and Engineering student interested
+                in web development and building simple, useful and
+                user friendly web applications.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#projects" class="btn primary">
+                    View Projects
+                </a>
+
+                <a href="Arpa_Ghosh_CV.pdf"
+                   target="_blank"
+                   class="btn secondary">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    View CV
+                </a>
+
             </div>
-        </div>
-        <div class="card" style="border-left-color: #e73c7e;">
-            <h3>Basic Web Calculator</h3>
-            <p>An interactive and responsive calculator application built with HTML, CSS, and JavaScript.</p>
-            <div style="margin-top: 15px;">
-                <a href="https://github.com/Arpa84/CodeAlpha_basic-calculator" target="_blank" class="project-btn">View Code</a>
+
+            <div class="social">
+
+                <a href="https://github.com/Arpa84" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/arpa-ghosh-06bb08382/"
+                   target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:ghosharpa85@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
             </div>
+
         </div>
-        <div class="card" style="border-left-color: #23d5ab;">
-            <h3>CodeAlpha Image Gallery</h3>
-            <p>A modern image gallery showcasing responsive layout and smooth user interaction.</p>
-            <div style="margin-top: 15px;">
-                <a href="https://github.com/Arpa84/CodeAlpha_ImageGallery" target="_blank" class="project-btn">View Code</a>
-            </div>
+
+
+        <div class="profile">
+            <img src="New folder/profile.png" alt="Arpa Ghosh">
         </div>
+
     </section>
 
-    <section id="achievements" class="section show">
-        <h2>Achievements</h2>
-        <div class="certificates-grid">
-            <div class="cert-card">
-                <div class="cert-icon"><i class="fas fa-code"></i></div>
-                <h3>Intra-University Programming Contest</h3>
-                <p>Participated as a member of Team "AMN_Trio" in the Senior category during BAIUST CSE Fall Fest 2025.</p>
-                <div style="margin-top: 15px;">
-                    <a href="certificate/certificate.pdf" target="_blank" class="project-btn" style="background: #e73c7e;">View Certificate</a>
+
+    <!-- About -->
+    <section class="section" id="about">
+
+        <div class="section-title">
+            <p>ABOUT ME</p>
+            <h2>Who I Am</h2>
+        </div>
+
+        <div class="about">
+
+            <div class="about-text">
+
+                <p>
+                    I am currently studying Bachelor of Science in Computer
+                    Science and Engineering at Bangladesh Army International
+                    University of Science and Technology (BAIUST).
+                </p>
+
+                <p>
+                    I am interested in web development and enjoy creating
+                    responsive and practical websites and web applications.
+                    I have experience with HTML, CSS, JavaScript, Python,
+                    Django, C++ and Git/GitHub.
+                </p>
+
+                <p>
+                    I am continuously learning new technologies and improving
+                    my skills through academic and personal projects.
+                </p>
+
+            </div>
+
+            <div class="about-info">
+
+                <div>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>Degree</span>
+                    <strong>B.Sc. in CSE</strong>
                 </div>
+
+                <div>
+                    <i class="fa-solid fa-building-columns"></i>
+                    <span>University</span>
+                    <strong>BAIUST</strong>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <span>Interested In</span>
+                    <strong>Web Development</strong>
+                </div>
+
             </div>
-            <div class="cert-card">
-                <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
-                <h3>Engineering Student</h3>
-                <p>Focused on mastering computer science core concepts and building modern web technologies.</p>
-            </div>
+
         </div>
+
     </section>
 
-    <section id="contact" class="section show" style="text-align: center; padding-bottom: 80px;">
-        <h2>Contact Me</h2>
-        <p>Let's connect and build something amazing together!</p>
-        <div class="social-links" style="font-size: 2.5rem; display: flex; justify-content: center; gap: 40px; margin-top: 30px;">
-            <a href="mailto:ghosharpa85@gmail.com" title="Email Me" style="color: #ea4335;"><i class="fas fa-envelope"></i></a>
-            <a href="https://www.linkedin.com/in/arpa-ghosh-06bb08382/" target="_blank" title="LinkedIn Profile" style="color: #0077b5;"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/Arpa84" target="_blank" title="GitHub Profile" style="color: #333;"><i class="fab fa-github"></i></a>
+
+    <!-- Skills -->
+    <section class="section light" id="skills">
+
+        <div class="section-title">
+            <p>SKILLS</p>
+            <h2>Technical Skills</h2>
         </div>
+
+        <div class="skills">
+
+            <div class="skill">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML</h3>
+                <p>Web page structure</p>
+            </div>
+
+            <div class="skill">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <p>Web page styling</p>
+            </div>
+
+            <div class="skill">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Basic web interaction</p>
+            </div>
+
+            <div class="skill">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+                <p>Programming basics</p>
+            </div>
+
+            <div class="skill">
+                <i class="fa-solid fa-server"></i>
+                <h3>Django</h3>
+                <p>Basic web backend</p>
+            </div>
+
+            <div class="skill">
+                <i class="fa-brands fa-git-alt"></i>
+                <h3>Git & GitHub</h3>
+                <p>Version control</p>
+            </div>
+
+            <div class="skill">
+                <i class="fa-solid fa-code"></i>
+                <h3>C++</h3>
+                <p>Programming fundamentals</p>
+            </div>
+
+            <div class="skill">
+                <i class="fa-solid fa-database"></i>
+                <h3>SQL</h3>
+                <p>Basic database queries</p>
+            </div>
+
+        </div>
+
     </section>
 
+
+    <!-- Education -->
+    <section class="section" id="education">
+
+        <div class="section-title">
+            <p>EDUCATION</p>
+            <h2>Academic Background</h2>
+        </div>
+
+        <div class="education">
+
+            <div class="edu-item">
+
+                <div class="dot"></div>
+
+                <div class="edu-content">
+
+                    <span>Currently Studying</span>
+
+                    <h3>
+                        B.Sc. in Computer Science & Engineering
+                    </h3>
+
+                    <h4>
+                        Bangladesh Army International University of
+                        Science & Technology (BAIUST)
+                    </h4>
+
+                    <p>
+                        Currently Studying
+                       
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="edu-item">
+
+                <div class="dot"></div>
+
+                <div class="edu-content">
+
+                    <span>2020</span>
+
+                    <h3>Higher Secondary Certificate (HSC)</h3>
+
+                    <h4>
+                        Barura Shahid Smrity Government College
+                    </h4>
+
+                    <p>GPA: 5.00</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="edu-item">
+
+                <div class="dot"></div>
+
+                <div class="edu-content">
+
+                    <span>2018</span>
+
+                    <h3>Secondary School Certificate (SSC)</h3>
+
+                    <h4>
+                        Shaher Banu Ideal School and College
+                    </h4>
+
+                    <p>GPA: 5.00</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section class="section light" id="projects">
+
+        <div class="section-title">
+            <p>PROJECTS</p>
+            <h2>My Work</h2>
+        </div>
+
+        <div class="projects">
+
+
+            <!-- Project 1 -->
+            <div class="project">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-building"></i>
+                </div>
+
+                <div>
+
+                    <span class="status">Completed</span>
+
+                    <h3>Office Employee Management System</h3>
+
+                    <p>
+                        A Django based employee management system for
+                        managing employees, roles and departments.
+                    </p>
+
+                    <div class="tags">
+                        <span>Django</span>
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>SQLite</span>
+                    </div>
+
+                    <a href="https://github.com/Arpa84/office_emp_proj"
+                       target="_blank"
+                       class="github-link">
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 2 -->
+            <div class="project">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-calculator"></i>
+                </div>
+
+                <div>
+
+                    <span class="status">Completed</span>
+
+                    <h3>Basic Web Calculator</h3>
+
+                    <p>
+                        A simple calculator made with HTML, CSS and
+                        JavaScript for basic arithmetic operations.
+                    </p>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/Arpa84/CodeAlpha_basic-calculator"
+                       target="_blank"
+                       class="github-link">
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 3 -->
+            <div class="project">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-images"></i>
+                </div>
+
+                <div>
+
+                    <span class="status">Completed</span>
+
+                    <h3>Image Gallery</h3>
+
+                    <p>
+                        A responsive image gallery developed using
+                        HTML, CSS and JavaScript.
+                    </p>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/Arpa84/CodeAlpha_ImageGallery"
+                       target="_blank"
+                       class="github-link">
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 4 -->
+            <div class="project">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                </div>
+
+                <div>
+
+                    <span class="status developing">In Development</span>
+
+                    <h3>Smart Campus Issue Tracker</h3>
+
+                    <p>
+                        A campus complaint management system where students
+                        can submit and track issues. An admin dashboard and
+                        basic analytics will also be included.
+                    </p>
+
+                    <div class="tags">
+                        <span>Django</span>
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Chart.js</span>
+                    </div>
+
+                    <a href="https://github.com/Arpa84"
+                       target="_blank"
+                       class="github-link">
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+
+        <div class="section-title">
+            <p>ACHIEVEMENTS</p>
+            <h2>Activities & Certificate</h2>
+        </div>
+
+        <div class="achievement">
+
+            <div class="achievement-icon">
+                <i class="fa-solid fa-trophy"></i>
+            </div>
+
+            <div>
+
+                <span>BAIUST CSE Fall Fest 2025</span>
+
+                <h3>
+                    Intra-University Programming Contest
+                </h3>
+
+                <p>
+                    Participated as a member of Team
+                    <strong>AMN_Trio</strong> in the Senior category
+                    of the BAIUST CSE Fall Fest 2025 Intra-University
+                    Programming Contest.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="certificate">
+
+            <div>
+                <i class="fa-solid fa-certificate"></i>
+            </div>
+
+            <div>
+                <h3>Certificate</h3>
+                <p>View my certificate.</p>
+            </div>
+
+            <a href="certificate/certificate.pdf"
+               target="_blank">
+                View Certificate
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="section light" id="contact">
+
+        <div class="section-title">
+            <p>CONTACT</p>
+            <h2>Let's Connect</h2>
+        </div>
+
+        <div class="contact">
+
+            <div class="contact-text">
+
+                <h3>Get in touch</h3>
+
+                <p>
+                    If you would like to discuss a project, opportunity
+                    or simply connect with me, feel free to contact me.
+                </p>
+
+            </div>
+
+
+            <div class="contact-info">
+
+                <a href="mailto:ghosharpa85@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <div>
+                        <span>Email</span>
+                        <strong>ghosharpa85@gmail.com</strong>
+                    </div>
+                </a>
+
+
+                <a href="https://www.linkedin.com/in/arpa-ghosh-06bb08382/"
+                   target="_blank">
+
+                    <i class="fa-brands fa-linkedin"></i>
+
+                    <div>
+                        <span>LinkedIn</span>
+                        <strong>Arpa Ghosh</strong>
+                    </div>
+
+                </a>
+
+
+                <a href="https://github.com/Arpa84"
+                   target="_blank">
+
+                    <i class="fa-brands fa-github"></i>
+
+                    <div>
+                        <span>GitHub</span>
+                        <strong>Arpa84</strong>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Arpa Portfolio</p>
+
+        <p>
+            © 2026 Arpa Ghosh. All Rights Reserved.
+        </p>
+
     </footer>
 
+
     <script src="script.js"></script>
+
 </body>
 </html>

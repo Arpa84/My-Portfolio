@@ -1,18 +1,26 @@
-window.addEventListener("scroll",()=>{
-document.getElementById("nav")
-.classList.toggle("scrolled",window.scrollY>50)
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
 
-document.querySelectorAll(".section").forEach(sec=>{
-const top=sec.getBoundingClientRect().top
+menuBtn.addEventListener("click", function () {
 
-if(top<window.innerHeight-100){
-sec.classList.add("show")
-}
+    navMenu.classList.toggle("show");
 
-})
-})
+    if (navMenu.classList.contains("show")) {
+        menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+    } else {
+        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }
 
-function scrollToProjects(){
-document.getElementById("projects")
-.scrollIntoView()
-}
+});
+
+
+const navLinks = document.querySelectorAll(".nav-menu a");
+
+navLinks.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+        navMenu.classList.remove("show");
+        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    });
+
+});
